@@ -7,16 +7,34 @@
 	<title>Examen Primer Parcial - Diseño Web I</title>
 	<link href="css/bootstrap.min.css" rel="stylesheet">
 	<link href="css/style.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Material+Icons">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Asimovian&family=Dancing+Script:wght@400..700&family=Germania+One&display=swap"
+		rel="stylesheet">
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-EE83C6T6VE"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag() { dataLayer.push(arguments); }
+		gtag('js', new Date());
+
+		gtag('config', 'G-EE83C6T6VE');
+	</script>
+
+
 	<style>
-		@media ( width <= 600px) {
+		@media (width <=600px) {
 			.titulo {
 				color: red;
 				font-size: 20px;
 			}
-			
+
 		}
 
-		@media ( width >= 601px) {
+		@media (width >=601px) {
 			.titulo {
 				color: blue;
 				font-size: 30px;
@@ -28,6 +46,7 @@
 			0% {
 				transform: rotate(0deg);
 			}
+
 			100% {
 				transform: rotate(360deg);
 			}
@@ -41,9 +60,11 @@
 			0% {
 				opacity: 1;
 			}
+
 			50% {
 				opacity: 0;
 			}
+
 			100% {
 				opacity: 1;
 			}
@@ -57,15 +78,19 @@
 			0% {
 				color: #000000;
 			}
+
 			25% {
 				color: #ff0000;
 			}
+
 			50% {
 				color: #00ff00;
 			}
+
 			75% {
 				color: #0000ff;
 			}
+
 			100% {
 				color: #ffffff;
 			}
@@ -75,6 +100,17 @@
 			animation: cambiocolor 10s linear infinite;
 		}
 
+		.sombreado {
+			box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+		}
+
+
+		.dancing-script {
+			font-family: "Dancing Script", cursive;
+			font-optical-sizing: auto;
+
+			font-style: normal;
+		}
 	</style>
 
 </head>
@@ -113,20 +149,26 @@
 
 		<section id="hero" class="section">
 			<div class="container">
+				<div class="sombreado">
+					<div class="row d-flex align-items-center">
+						<article class="col-md-6 col-sm-6 col-12 ">
+							<span class="material-icons">home</span>
+							<h2 class="titulo">Beauty is on the Outside</h2>
+							<p id="hero_text" class="dancing-script">Lorem ipsum dolor sit amet, consectetur adipisicing
+								elit. Aperiam
+								consectetur, doloremque
+								quibusdam nobis rerum, autem saepe animi corporis quod magnam tempore porro,
+								reprehenderit
+								voluptate suscipit ducimus ab aliquam ipsum in?</p>
+							<a href="#" class="btn btn-dark boton_parpadeo">Book a Model Now</a>
+						</article>
 
-				<div class="row d-flex align-items-center">
-					<article class="col-md-6 col-sm-6 col-12 ">
-						<h2 class="titulo">Beauty is on the Outside</h2>
-						<p id="hero_text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aperiam consectetur, doloremque
-							quibusdam nobis rerum, autem saepe animi corporis quod magnam tempore porro, reprehenderit
-							voluptate suscipit ducimus ab aliquam ipsum in?</p>
-						<a href="#" class="btn btn-dark boton_parpadeo">Book a Model Now</a>
-					</article>
-
-					<article class="col-md-6 col-sm-6 col-12">
-						<img src="img/Img-1.jpg" alt="imagen" class="img-fluid">
-					</article>
+						<article class="col-md-6 col-sm-6 col-12">
+							<img src="img/Img-1.jpg" alt="imagen" class="img-fluid">
+						</article>
+					</div>
 				</div>
+
 
 			</div>
 		</section>
@@ -146,7 +188,7 @@
 						<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aperiam consectetur, doloremque
 							quibusdam nobis rerum, autem saepe animi corporis quod magnam tempore porro, reprehenderit
 							voluptate suscipit ducimus ab aliquam ipsum in?</p>
-						<a href="#" class="btn btn-light">Book a Model Now</a>
+						<a href="https://hsuazop-unitec.github.io/bizland/" class="btn btn-light">Book a Model Now</a>
 					</article>
 
 				</div>
@@ -210,21 +252,26 @@
 							<div class="col-4">
 								<br />
 								<br />
-								<div class="card mb-3" style="max-width: 540px;">
-									<div class="row g-0">
-										<div class="col-md-4">
-											<img src="img/model-2.jpg" class="img-fluid rounded-start" alt="...">
-										</div>
-										<div class="col-md-8">
-											<div class="card-body">
-												<h5 class="card-title">Camisa Blanca</h5>
-												<p class="card-text">Una camisa diseñada por los mejores diseñadores</p>
-												<p class="card-text"><small class="text-body-secondary">Last updated 3
-														mins ago</small></p>
+								<div class="sombreado">
+									<div class="card mb-3" style="max-width: 540px;">
+										<div class="row g-0">
+											<div class="col-md-4">
+												<img src="img/model-2.jpg" class="img-fluid rounded-start" alt="...">
+											</div>
+											<div class="col-md-8">
+												<div class="card-body">
+													<h5 class="card-title">Camisa Blanca</h5>
+													<p class="card-text">Una camisa diseñada por los mejores diseñadores
+													</p>
+													<p class="card-text"><small class="text-body-secondary">Last updated
+															3
+															mins ago</small></p>
+												</div>
 											</div>
 										</div>
 									</div>
 								</div>
+
 							</div>
 							<div class="col-4">
 								<br />
@@ -291,14 +338,16 @@
 							<button class="accordion-button" type="button" data-bs-toggle="collapse"
 								data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true"
 								aria-controls="panelsStayOpen-collapseOne">
-								Como se realizan los envios? 
+								Como se realizan los envios?
 							</button>
 						</h2>
 						<div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
 							<div class="accordion-body">
-								<strong>Envios.</strong> 
-								Los envios se hacen a traves de la empresa de paqueteria que el cliente elija, ya sea DHL, FedEx, UPS, etc.
-								el costo del envio corre a cargo del cliente, y el tiempo de entrega depende de la empresa de paqueteria que se elija.
+								<strong>Envios.</strong>
+								Los envios se hacen a traves de la empresa de paqueteria que el cliente elija, ya sea
+								DHL, FedEx, UPS, etc.
+								el costo del envio corre a cargo del cliente, y el tiempo de entrega depende de la
+								empresa de paqueteria que se elija.
 							</div>
 						</div>
 					</div>
